@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-06",
+  "as_of": "2026-07",
   "embargo_months": 5,
   "note": "Regime history is published with a 5-month delay. Each month-end decision's salted SHA-256 publishes immediately in decision_hashes.csv and is revealed (nonce + plaintext) when the month clears the embargo \u2014 every call is publicly timestamped when made, tradeable only by subscribers.",
   "source": "FRED (fredgraph.csv, no key)",
@@ -8,13 +8,13 @@
       "position": 100,
       "since": "2023-02",
       "regime": "ON",
-      "price": 30276.35
+      "price": 28274.2
     },
     "BTC": {
       "position": 0,
       "since": "2025-12",
       "regime": "OFF",
-      "price": 58585.96
+      "price": 62886.64
     }
   }
 }
